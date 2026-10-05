@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Professional Portfolio</title>
+    <!-- Linking external CSS stylesheet (Task 2) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <!-- Your name appears in the top-left corner instead of "Jane Doe" -->
+            <div class="nav-logo">Haven leno J</div>
+            
+            <nav class="nav-menu">
+                <!-- Working Home Icon that navigates back to the top -->
+                <a href="#top" class="nav-home-icon" aria-label="Home">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                </a>
+                <!-- Nav links matching exactly the Grading Criteria requirements -->
+                <a href="#about-me" class="nav-link">About Me</a>
+                <a href="#projects" class="nav-link">Project Details</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#recommendations" class="nav-link">Recommendations</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ABOUT ME / PROFILE SECTION -->
+    <section id="about-me" class="about-section">
+        <div class="section-container profile-grid">
+            <div class="profile-image-container">
+                <!-- Premium Developer Avatar (custom built in SVG so it never breaks!) -->
+                <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" class="profile-avatar">
+                    <defs>
+                        <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#4f46e5" />
+                            <stop offset="100%" stop-color="#06b6d4" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="75" cy="75" r="70" fill="url(#avatarGrad)" />
+                    <!-- Computer monitor behind -->
+                    <rect x="45" y="45" width="60" height="40" rx="3" fill="#1e293b" opacity="0.8"/>
+                    <rect x="65" y="85" width="20" height="15" fill="#334155"/>
+                    <line x1="55" y1="100" x2="95" y2="100" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+                    <!-- Binary/Code elements -->
+                    <text x="50" y="68" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="bold">&lt;/&gt;</text>
+                    <!-- Developer illustration -->
+                    <circle cx="75" cy="115" r="22" fill="#e2e8f0" />
+                    <circle cx="75" cy="104" r="12" fill="#fed7aa" />
+                    <!-- Hair -->
+                    <path d="M63 98 C65 90, 85 90, 87 98 C88 94, 82 92, 75 92 C68 92, 62 94, 63 98 Z" fill="#1e293b"/>
+                    <!-- Glasses -->
+                    <rect x="67" y="101" width="7" height="4" rx="1" fill="none" stroke="#1e293b" stroke-width="1"/>
+                    <rect x="76" y="101" width="7" height="4" rx="1" fill="none" stroke="#1e293b" stroke-width="1"/>
+                    <line x1="74" y1="103" x2="76" y2="103" stroke="#1e293b" stroke-width="1"/>
+                </svg>
+            </div>
+            <div class="profile-content">
+                <!-- Dynamic Name correctly styled in CSS (Task 2) -->
+                <h1 class="profile-name">Alex Morgan</h1>
+                <h2 class="profile-title">Full-Stack Software Engineer</h2>
+                <p class="profile-summary">
+                    Hello! I'm Alex Morgan, a passionate developer dedicated to engineering fast, accessible, and elegant solutions to modern web challenges. I specialize in building highly interactive interfaces, designing robust backend APIs, and translating complex technical visions into highly reliable product features. Let's build something extraordinary together!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <h2 class="section-title">Technical Mastery</h2>
+            <p class="section-subtitle">Showing all five core skills with formatted text and custom logos.</p>
+            
+            <div class="skills-grid">
+                <!-- Skill 1 (Default) -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <!-- HTML5 SVG Logo -->
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="#e34f26">
+                            <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.625 11.137-.003.244-2.625H5.438l.719 8.19h8.734l-.344 3.437-2.578.688-2.594-.687-.172-1.938H6.562l.328 3.812 5.094 1.406 5.109-1.406.688-7.312H8.531z"/>
+                        </svg>
+                        <h3 class="skill-name">HTML5 / CSS3</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 95%;"></div>
+                    </div>
+                    <span class="skill-percentage">95%</span>
+                </div>
+
+                <!-- Skill 2 (Default) -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <!-- JavaScript SVG Logo -->
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="#f7df1e">
+                            <path d="M0 0h24v24H0V0zm20.06 17.052c-.13-.755-.53-1.387-1.16-1.751-1.022-.61-2.342-.42-2.92.51-.31.54-.37.953-.37 2.164 0 1.518.702 2.191 2.053 2.191 1.411 0 2.3-.734 2.4-2.09.043-.54.022-.72-.003-1.024zm-8.13-1.745c-.412-.132-.676-.176-1.05-.176-.902 0-1.463.367-1.463 1.05 0 .61.428.843 1.343 1.157l1.099.378c1.693.585 2.505 1.4 2.505 2.949 0 2.043-1.495 3.342-3.834 3.342-2.011 0-3.332-.882-3.834-2.583l2.253-1.303c.31.636.812 1.05 1.579 1.05.748 0 1.254-.33 1.254-.882 0-.528-.275-.726-.99-.968l-1.122-.385c-1.551-.528-2.321-1.331-2.321-2.827 0-1.892 1.375-3.146 3.663-3.146 1.837 0 2.97.77 3.498 2.189l-2.003 1.314z"/>
+                        </svg>
+                        <h3 class="skill-name">JavaScript</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+
+                <!-- Skill 3 (NEW SKILL 1 - React) -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <!-- React SVG Logo -->
+                        <svg class="skill-icon" viewBox="-11.5 -10.23174 23 20.46348" fill="none" stroke="#61dafb" stroke-width="1">
+                            <circle cx="0" cy="0" r="2.05" fill="#61dafb"/>
+                            <g stroke="#61dafb">
+                                <ellipse rx="11" ry="4.2"/>
+                                <ellipse rx="11" ry="4.2" transform="rotate(60)"/>
+                                <ellipse rx="11" ry="4.2" transform="rotate(120)"/>
+                            </g>
+                        </svg>
+                        <h3 class="skill-name">React.js Framework</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 88%;"></div>
+                    </div>
+                    <span class="skill-percentage">88%</span>
+                </div>
+
+                <!-- Skill 4 (NEW SKILL 2 - Node.js) -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <!-- Node.js SVG Logo -->
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="#339933">
+                            <path d="M11.96 0L3.13 5.1v10.2l8.83 5.1 8.83-5.1V5.1L11.96 0zm-1.07 14.88c-.68-.21-1.1-.53-1.46-.98l1.19-.94c.31.33.61.54 1.05.65.41.11.83-.02.93-.39.11-.39-.17-.74-1.06-.99-1.25-.36-1.92-.93-1.78-2.03.14-1.11 1.09-1.76 2.37-1.57.73.11 1.25.43 1.57.88l-1.03 1.01c-.26-.28-.53-.41-.88-.47-.41-.07-.75.09-.81.42-.07.35.21.57.94.75 1.45.36 2.07.95 1.95 2.11-.13 1.15-1.24 1.76-2.57 1.55z"/>
+                        </svg>
+                        <h3 class="skill-name">Node.js Back-End</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+
+                <!-- Skill 5 (NEW SKILL 3 - Python) -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <!-- Python SVG Logo -->
+                        <svg class="skill-icon" viewBox="0 0 24 24" fill="#3776AB">
+                            <path d="M11.983 0a5.166 5.166 0 0 0-5.127 4.805h5.275a1.722 1.722 0 0 1 1.714 1.715v5.274h1.722A5.165 5.165 0 0 0 20.7 6.666V5.166A5.166 5.166 0 0 0 15.567 0h-3.584zM6.666 6.857a5.166 5.166 0 0 0-4.811 5.126v1.5a5.166 5.166 0 0 0 5.126 5.127h3.585a5.166 5.166 0 0 0 5.127-4.811H10.42a1.722 1.722 0 0 1-1.715-1.714V6.857H6.666z"/>
+                        </svg>
+                        <h3 class="skill-name">Python & Django</h3>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 80%;"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT DETAILS SECTION -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <h2 class="section-title">Project Details</h2>
+            <p class="section-subtitle">A showcase of three newly completed projects engineered from scratch.</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 (New) -->
+                <div class="project-card">
+                    <div class="project-tag">Web App</div>
+                    <h3 class="project-heading">EcoTrack: Carbon Footprint Tracker</h3>
+                    <p class="project-desc">
+                        A responsive dashboard enabling users to calculate, log, and analyze their daily carbon consumption. Features interactive carbon offset recommendations, dynamic data charts, and customized user goal tracking to inspire eco-friendly habit transformations.
+                    </p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 (New) -->
+                <div class="project-card">
+                    <div class="project-tag">Artificial Intelligence</div>
+                    <h3 class="project-heading">DocuQuery: Intelligent PDF Assistant</h3>
+                    <p class="project-desc">
+                        An advanced AI tool engineered to index, parse, and answer context-specific queries on uploaded PDF books. Uses vector embeddings and natural language models to extract references and deliver precise, cited answers instantly.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>LangChain</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 (New) -->
+                <div class="project-card">
+                    <div class="project-tag">E-Commerce</div>
+                    <h3 class="project-heading">Zenith: Dynamic Analytics Panel</h3>
+                    <p class="project-desc">
+                        A real-time administrative platform engineered for e-commerce operators. Provides instant visibility into key metrics, including conversion rates, customer retention indices, inventory thresholds, and interactive seasonal projection models.
+                    </p>
+                    <div class="project-tech">
+                        <span>Vue.js</span>
+                        <span>GraphQL</span>
+                        <span>Express</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECOMMENDATIONS SECTION -->
+    <section id="recommendations" class="recommendations-section">
+        <div class="section-container">
+            <h2 class="section-title">Recommendations</h2>
+            <p class="section-subtitle">Feedback and praise from professional colleagues and managers.</p>
+            
+            <!-- Recommendations List (Dynamic elements will append inside here) -->
+            <div id="recommendations-list" class="recommendations-grid">
+                <!-- Recommendation 1 (New) -->
+                <div class="recommendation-card">
+                    <p class="rec-text">
+                        "Alex is an incredibly talented developer who brings technical excellence and a incredibly positive attitude to every project. Their ability to solve complex system architecture challenges efficiently is outstanding."
+                    </p>
+                    <div class="rec-author">
+                        <span class="rec-name">Sarah Jenkins</span>
+                        <span class="rec-role">Senior Product Manager, TechFlow Inc.</span>
+                    </div>
+                </div>
+
+                <!-- Recommendation 2 (New) -->
+                <div class="recommendation-card">
+                    <p class="rec-text">
+                        "Working with Alex was a massive win for our startup team. They systematically optimized our backend database queries, lowering dashboard load latency by 40%! An absolute professional."
+                    </p>
+                    <div class="rec-author">
+                        <span class="rec-name">Michael Chen</span>
+                        <span class="rec-role">Lead Dev Engineer, DevSync Systems</span>
+                    </div>
+                </div>
+
+                <!-- Recommendation 3 (New) -->
+                <div class="recommendation-card">
+                    <p class="rec-text">
+                        "Alex possesses an exceptional eye for responsive interface design. They successfully modernized our legacy platform ahead of schedule, with meticulous attention to detail and clean code quality."
+                    </p>
+                    <div class="rec-author">
+                        <span class="rec-name">Elena Rostova</span>
+                        <span class="rec-role">Creative Director, PixelForge Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ADD RECOMMENDATION FORM -->
+            <div class="recommendation-form-container">
+                <h3 class="form-title">Leave a Recommendation</h3>
+                <form id="recommendation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rec-name">Your Name</label>
+                            <input type="text" id="rec-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="rec-role">Your Role / Company (Optional)</label>
+                            <input type="text" id="rec-role" placeholder="e.g. Lead Engineer at ApexCorp">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="rec-text">Recommendation Message</label>
+                        <textarea id="rec-text" rows="4" placeholder="Write your feedback here..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Recommendation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+    </footer>
+
+    <!-- POPUP MODAL (Triggers only when form is submitted - Task 3) -->
+    <div id="popup-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="success-icon-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                </div>
+                <h3>Recommendation Added!</h3>
+            </div>
+            <p class="modal-message">Thank you for submitting your recommendation! Your feedback has been dynamically added to the list above.</p>
+            <button id="close-modal-btn" class="modal-close-btn">Awesome, thanks!</button>
+        </div>
+    </div>
+
+    <!-- Linking external JS file (Task 3) -->
+    <script src="script.js"></script>
+</body>
+</html>

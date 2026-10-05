@@ -5,7 +5,7 @@ body{
 }.hero {
     width: 100%;
     height: 75vh;
-    background-image: url('/Fashion-Ecommerce-Page/asset/hero-bg.avif');
+    background-image: url('/Fashion-Ecommerce-Page/assets/hero-bg.avif');
     background-size: cover;
     background-repeat: no-repeat;
 }
@@ -22,7 +22,7 @@ body{
     background-image:
         linear-gradient(rgba(0,0,0,0.3),
         rgba(0,0,0,0.3)),
-        url("asset/hero-bg.avif");
+        url("/Fashion-Ecommerce-Page/assets/hero-bg.avif");
 
     background-size:cover;
     background-position:center;
@@ -33,12 +33,10 @@ body{
 
 .navbar{
     display:flex;
-    justify-content:flex-end;
+    justify-content:space-between;
     align-items:center;
-
     padding:25px 50px;
 }
-
 .nav-links{
     display:flex;
     align-items:center;
@@ -97,16 +95,16 @@ body{
     flex-wrap:wrap;
 }
 
-.category{
+.categories{
     text-align:center;
 }
 
-.category h2{
+.categories h2{
     margin-bottom:20px;
     font-size:35px;
 }
 
-.category img{
+.categories img{
     width:350px;
     height:250px;
     object-fit:cover;
@@ -114,7 +112,53 @@ body{
     transition:0.5s;
 }
 .copy-right {
-text-align:center;
+display:flex;
+justify-content:center;
 }
+.search-box{
+    display:flex;
+    align-items:center;
+    background:white;
+    border-radius:30px;
+    overflow:hidden;
+    margin-left:20px;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    padding:10px 15px;
+    width:180px;
+    font-size:15px;
+}
+
+.search-button{
+    border:none;
+    background:#8E6C50;
+    padding:10px 15px;
+    cursor:pointer;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.search-button img{
+    width:23px;
+    height:23px;
+    border-radius:30%
+}
+
+.search-button:hover{
+    background:#543926;
+}
+.nav-links a:hover{
+    background:#543926;
+    border-radius:8px;
+}
+.categories img:hover{
+    transform:scale(1.05);
+}
+
 
 
